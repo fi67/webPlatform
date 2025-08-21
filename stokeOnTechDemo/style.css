@@ -1,0 +1,167 @@
+/* main styles on all screen sizes */
+body {
+  margin: 0;
+}
+main {
+  padding: 1rem;
+  margin: 0;
+}
+
+header,
+footer {
+  background-color: var(--headfoot-background-colour);
+  padding: .5rem;
+  color: var(--headfoot-text-colour);
+}
+
+header {
+  display:flex;
+}
+
+footer p {
+  font-weight:800;
+  padding-bottom: 50px;
+}
+
+h1 {
+  font-size: 1.8rem;
+  width:70%;
+}
+
+h2 {
+  padding:0;
+  margin:0;
+  background-color:rebeccapurple;
+  color: rgba(255, 255, 255, 0.87);
+  padding: .5rem;
+} 
+
+h3 {
+  padding:0;
+  margin:0;
+} 
+
+/* styling the tag with an id of myPage */
+#myPage {
+  min-width: 320px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: var(--primary-background-colour);
+  color: var(--primary-text-colour);
+}
+/* styling the hero image on the home page */
+#hero {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#subImg {
+  width: 80%;
+  min-width: 200px;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+/* styling all boxes on index page*/
+#boxes {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content:center;
+  gap: 0.5rem;
+}
+
+.box {
+  border: 0.2rem solid #6F4E37;
+  padding: 1rem;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* news page */
+
+#newsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(300px, 100%), 1fr));
+  gap: 1.5rem;
+  grid-template-rows: auto 1fr auto;
+  margin:0;
+}
+#newsContainer .card {
+  display: grid;
+  border: 1px solid #cacaca;
+  border-radius: 6px;
+  grid-template-rows: subgrid;
+  grid-row: span 4;
+  gap: .25rem;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 19px 38px rgba(0,0,0,0.30), 0 15px 12px rgba(0,0,0,0.22);
+}
+
+#newsContainer .button {
+  padding:1rem;
+  background-color: #eb932b;
+  color:black;
+  text-decoration: none;
+  display:block;
+  margin:1rem auto 1rem 0;
+  width:50%;
+}
+
+#newsContainer img {
+  width: 100%;
+  max-width: 350px;
+  padding:0;
+  height: auto;
+  margin:0 auto;
+  display:block;
+}
+
+#newsContainer p, #newsContainer h3 {
+  width:100%;
+  padding:0;
+  margin:.5rem .5rem 0 .5rem;
+} 
+
+@media screen and (min-width: 40rem) {
+
+  h2 {
+    background-color:rgb(2, 57, 2);
+  } 
+  
+  /* box on index page */
+  .box {
+    width: calc(50% - 1rem);
+  }
+
+}
+/* extra large screen devices */
+
+@media screen and (min-width: 60rem) {
+  h2 {
+    background-color:rgb(2, 30, 57);
+  } 
+
+  /* box on index page */
+  .box {
+    width: calc(33% - 1rem);
+  }
+ 
+}
+
+/* extra extra large screen devices */
+
+@media screen and (min-width: 70rem) {
+  h2 {
+    background-color:rgb(45, 12, 9);
+  } 
+  /* box on index page */
+  .box {
+    width: calc(25% - 1rem);
+  }
+ 
+}

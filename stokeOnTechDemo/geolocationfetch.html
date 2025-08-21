@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>has</title>
+
+    <link rel="stylesheet" href="has.css">
+    <link rel="stylesheet" href="navstyle.css">
+    <script src="geolocationfetch.js" defer></script>
+    <link rel="stylesheet" href="geolocationfetch.css">
+    <link rel="stylesheet" href="navstyle.css">
+</head>
+
+<body>
+    <header>
+        <h1>Geolocation and fetch</h1>
+    </header>
+    <nav class="mainNav">
+        <ul>
+            <li><a href="demos.html" aria-current="page">Demos</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="kittycafe.html">Cafe</a></li>
+            <li><a href="news.html">News</a></li>
+
+        </ul>
+    </nav>
+    <main>
+
+        <h1>How far am I from the International Space Station?</h1>
+        <p class="muted">Runs once on page load.</p>
+
+        <div class="grid">
+            <div class="tile">
+                <h2>Your location</h2>
+                <div class="mono" id="user-loc">Waiting for permission…</div>
+                <div class="muted" id="user-town"></div>
+            </div>
+            <div class="tile">
+                <h2>ISS location</h2>
+                <div class="mono" id="iss-loc">Fetching…</div>
+                <div class="muted" id="iss-town"></div>
+            </div>
+        </div>
+
+        <div class="distance">
+            <strong>Distance:</strong> <span id="distance">—</span> miles
+        </div>
+
+        <p class="error" id="error"></p>
+
+    </main>
+</body>
+
+</html>

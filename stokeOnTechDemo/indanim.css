@@ -1,0 +1,38 @@
+@keyframes combined {
+	0% { translate: 0% 0; }
+	100% { translate: 100% 0; }
+
+	0%, 100% { scale: 1; }
+	5%, 95% { scale: 1.2; }
+
+	0% { rotate: 0deg; }
+	10%, 90% { rotate: 180deg; }
+	100% { rotate: 360deg; }
+}
+
+#target {
+    margin:5rem;
+	width: 10vw;
+	aspect-ratio: 1;
+	background: orangered;
+	border-radius: 1vw;
+    animation: combined 2s;
+	animation-fill-mode: forwards;
+}
+
+/** show a warning in browers that don't support it **/
+.warning {
+	padding: 1em;
+	border: 1px solid #ccc;
+	max-width: 100%;
+}
+.warning p {
+	margin: 0;
+	padding: 0;
+	text-align: center;
+}
+@supports (scale: 1) {
+	.warning {
+		display: none;
+	}
+}
